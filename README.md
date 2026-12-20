@@ -10,7 +10,7 @@
 
 | 文件 | 说明 |
 |---|---|
-| [`index.html`](https://aiyinsitan520.github.io/xigai-atlas/) | 离线可用的单页复习站：六条主线导图、易混对照、原题作答、视频带背和复习夹 |
+| [`index.html`](https://aiyinsitan520.github.io/xigai-atlas/) | 离线可用的单页复习站：六条主线导图、易混对照、原题作答（答错时在题干标出错词并给规范表述）、视频带背和复习夹 |
 | [`downloads/quick.pdf`](https://aiyinsitan520.github.io/xigai-atlas/downloads/quick.pdf) | 12 页考前速览，含十张回忆卡与三处视频勘误 |
 | [`downloads/full.pdf`](https://aiyinsitan520.github.io/xigai-atlas/downloads/full.pdf) | 127 页全书导图与易混辨析，附 60 个回看点索引 |
 | [`downloads/mindmap.xmind`](https://aiyinsitan520.github.io/xigai-atlas/downloads/mindmap.xmind) | 可编辑思维导图，共 28 张画布 |
@@ -21,7 +21,8 @@
 
 1. 先做页面里的“十张回忆卡”，遮住后两段，凭标题说答案，卡住再点时间回看。
 2. 用六条主线导图按章梳理，再用 64 组易混对照练“换了哪个主语或限定词”。
-3. 考前打印《考前速览》，隔天用自测题检查；进度可在复习夹导出为 JSON。
+3. 做原题时，答错会自动在题干用红色删除线标出错词、绿色给出正确表述；已为 109 道判断原题校对题干批注，点“重答本题”再练一遍。
+4. 考前打印《考前速览》，隔天用自测题检查；进度可在复习夹导出为 JSON。
 
 ## 页面与作者
 
