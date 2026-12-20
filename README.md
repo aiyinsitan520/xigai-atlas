@@ -2,7 +2,7 @@
 
 习近平新时代中国特色社会主义思想概论题库的思维导图、易混辨析、原题对照、视频带背与打印版。复习进度只保存在当前浏览器，不需要登录。
 
-[在线使用 GitHub Pages](https://github.io/aiyinsitan520/xigai-atlas/) · [Cloudflare Pages 镜像](https://xigai-atlas.pages.dev/) · [下载页](https://github.io/aiyinsitan520/xigai-atlas/downloads/) · [作者 GitHub](https://github.com/aiyinsitan520)
+[在线使用 GitHub Pages](https://aiyinsitan520.github.io/xigai-atlas/) · [Cloudflare Pages 镜像](https://xigai-atlas.pages.dev/) · [下载页](https://aiyinsitan520.github.io/xigai-atlas/downloads/) · [作者 GitHub](https://github.com/aiyinsitan520)
 
 **119 个考点 · 64 组易混辨析 · 1,098 道原题 · 12 道分级自测 · 10 张视频回忆卡 · 60 个回看点**
 
@@ -10,12 +10,12 @@
 
 | 文件 | 说明 |
 |---|---|
-| [`index.html`](https://github.io/aiyinsitan520/xigai-atlas/) | 离线可用的单页复习站：六条主线导图、易混对照、原题作答、视频带背和复习夹 |
-| [`downloads/quick.pdf`](https://github.io/aiyinsitan520/xigai-atlas/downloads/quick.pdf) | 12 页考前速览，含十张回忆卡与三处视频勘误 |
-| [`downloads/full.pdf`](https://github.io/aiyinsitan520/xigai-atlas/downloads/full.pdf) | 127 页全书导图与易混辨析，附 60 个回看点索引 |
-| [`downloads/mindmap.xmind`](https://github.io/aiyinsitan520/xigai-atlas/downloads/mindmap.xmind) | 可编辑思维导图，共 28 张画布 |
-| [`downloads/exercises.md`](https://github.io/aiyinsitan520/xigai-atlas/downloads/exercises.md) | 12 道分级自测题 |
-| [`downloads/solutions.md`](https://github.io/aiyinsitan520/xigai-atlas/downloads/solutions.md) | 自测答案、理由、过关标准与常见误区 |
+| [`index.html`](https://aiyinsitan520.github.io/xigai-atlas/) | 离线可用的单页复习站：六条主线导图、易混对照、原题作答、视频带背和复习夹 |
+| [`downloads/quick.pdf`](https://aiyinsitan520.github.io/xigai-atlas/downloads/quick.pdf) | 12 页考前速览，含十张回忆卡与三处视频勘误 |
+| [`downloads/full.pdf`](https://aiyinsitan520.github.io/xigai-atlas/downloads/full.pdf) | 127 页全书导图与易混辨析，附 60 个回看点索引 |
+| [`downloads/mindmap.xmind`](https://aiyinsitan520.github.io/xigai-atlas/downloads/mindmap.xmind) | 可编辑思维导图，共 28 张画布 |
+| [`downloads/exercises.md`](https://aiyinsitan520.github.io/xigai-atlas/downloads/exercises.md) | 12 道分级自测题 |
+| [`downloads/solutions.md`](https://aiyinsitan520.github.io/xigai-atlas/downloads/solutions.md) | 自测答案、理由、过关标准与常见误区 |
 
 ## 适合怎么用
 
