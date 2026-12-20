@@ -95,6 +95,10 @@ hr{border:none;border-top:1px solid var(--line);margin:24px 0}
 .pager{border-top:1px solid var(--line);padding-top:19px;margin-top:28px}
 .pager center{font-size:13px;color:var(--muted)}
 .tocbtn{display:none}
+#siteFoot{max-width:1350px;margin:0 auto;padding:18px clamp(22px,3.6vw,70px) 32px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:7px 18px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;line-height:1.75}
+#siteFoot a{color:var(--soft);font-weight:620;text-decoration:none}
+#siteFoot a:hover{color:var(--sea);text-decoration:underline;text-underline-offset:3px}
+#siteFoot .footLinks{display:flex;flex-wrap:wrap;gap:4px 14px}
 .tabsm{display:flex;align-items:center;gap:2px;background:#edf3f2;padding:3px;border-radius:9px}
 .tabsm button{border:none;background:transparent;min-height:30px;color:#516769;padding:4px 11px}
 .tabsm button.sel{background:#fff;color:var(--teal);box-shadow:0 1px 4px #143e3814}
@@ -378,6 +382,7 @@ body:has(dialog[open]){overflow:hidden}
  .brand>svg{width:31px;height:31px}#mainnav{order:3;width:100%;gap:6px;justify-content:space-between;align-self:auto;height:46px}
  #mainnav button{font-size:14px;gap:5px;font-weight:550}#mainnav button svg{display:none}.tools{height:36px;gap:6px}
  #content{padding:19px 4.3vw 40px}.pageHead{gap:6px;margin-bottom:9px}.pageHead .actions{gap:3px}
+ #siteFoot{padding:15px 4.3vw 28px;font-size:12px;gap:4px 12px}#siteFoot .footLinks{gap:3px 12px}
  .pageHead .lineup{gap:6px}.btn.tiny{font-size:12.5px;padding:6px 9px}.pageHead .actions .btn.tiny{min-height:34px}
  h1{font-size:24px;line-height:1.5}.lead{font-size:14px;margin-top:6px}.toolrow{margin:16px 0 10px;gap:8px}
  .tree{grid-template-columns:1fr;row-gap:13px;padding:14px 13px 17px 10px;min-height:0}.tree .trunk{width:fit-content;max-width:92%;justify-self:start;border-radius:10px;padding:10px 16px;font-size:16px}
@@ -439,7 +444,7 @@ body:has(dialog[open]){overflow:hidden}
  .hit:active,.leafBtn:active{transform:translateY(1px)}
 }
 @media print{
- #bar,#rail,.pageHead .actions,.tocbtn,.pager,.tools,.toolrow .tabsm,.refs,.noPrint,#toast,.reviewBar{display:none!important}
+ #bar,#rail,.pageHead .actions,.tocbtn,.pager,.tools,.toolrow .tabsm,.refs,.noPrint,#toast,.reviewBar,#siteFoot{display:none!important}
  #shell{display:block}#content{padding:0}body{background:white}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}
  .diagram,.memory,.trap,.caseBox,.twig,.section{break-inside:avoid}
 }
@@ -463,6 +468,10 @@ body:has(dialog[open]){overflow:hidden}
  <aside id="rail" aria-label="目录"></aside>
  <main id="content" tabindex="-1"></main>
 </div>
+<footer id="siteFoot">
+ <span>© 2026 习概复习图谱 · 作者 <a href="https://github.com/aiyinsitan520" target="_blank" rel="noopener noreferrer">GitHub @aiyinsitan520</a></span>
+ <span class="footLinks"><a href="https://github.com/aiyinsitan520/xigai-atlas" target="_blank" rel="noopener noreferrer">项目仓库</a><a href="https://aiyinsitan520.github.io/xigai-atlas/" target="_blank" rel="noopener noreferrer">GitHub Pages</a><a href="https://xigai-atlas.pages.dev/" target="_blank" rel="noopener noreferrer">Cloudflare Pages</a><a href="https://github.com/aiyinsitan520/xigai-atlas/issues" target="_blank" rel="noopener noreferrer">反馈</a></span>
+</footer>
 <dialog id="modal" aria-labelledby="dlgTitle"><div class="dlgHead"><h2 id="dlgTitle"></h2><button class="icon" data-action="close" aria-label="关闭"></button></div><div id="dlgBody"></div></dialog>
 <div role="status" id="toast" aria-live="polite"></div>
 <input type="file" id="restore" accept="application/json,.json" hidden>
@@ -927,6 +936,7 @@ function aboutPage(){
  detail('题库覆盖和重点标注','<p>本机解忧学习题库有 903 道章节题，另有 22、23、24 级三套标为期末真题的卷子，各 65 题。合计 1,098 个原题位，含跨组重复。未核验试卷独立真实性或未来命题安排。</p><p>全书导图按每题一个主考点归类，119 个考点。第 4、15、16 章只补卷中内容，第 14 章未见直接题，未扩写为独立考点。64 组辨析把相似问法横向串联，一题可以用于多个对照。星标表示该组或该点在三套卷中均有相关问题，不等于某条结论重复三次。无卷题的内容也可能考。</p><p>勘误在本复习版生效；实际题库保持原样。版本差异项只供核对，不计入作答统计。</p>'+go('查看校核明细','bank/notes'),true)+
  detail('记忆方法和记录','<p>画面、口令只作提示。先试着回忆，随后核对完整用语。想不起时 10 分钟再试。能独立说出的项目依次按 1、3、7、14、30 天后安排。间隔是方便上手的默认选择，并非适合每个人的最优时间。间隔从本次评分时算起，首次答对后到期复测才会升级。复习夹在打开本页时显示到期项目，不发系统通知。</p><p>记录保存在当前浏览器的本地存储。浏览器限制本地存储或换文件、换设备时，先导出进度。保存的 JSON 只含编号和学习记录。</p>')+
  detail('视频回看与核对边界','<p>“视频带背”把主片和四种同类讲法的已核对片段接到题库：十张回忆卡、60 个回看点和 3 处课件勘误。时间为近似回看起点，未逐秒听校全片；自动转写有误识别，术语以画面、题库和原文交叉核对。</p><p>空卡、小皮带背、之了易错题课与 2023 新教材朗读只对已列片段作结论；同类视频里另外四种仅核了页面和分集信息，未把未试听内容写成讲解结论。</p><div class="sourceLinks">'+[['小发宝耶 · 主视频（39:49）','https://www.bilibili.com/video/BV1jy6mBFE2T/?t=56.2'],['空卡 · 12 分钟框架','https://www.bilibili.com/video/BV1hPCEByEd8/'],['小皮不讲理 · 分段带背','https://www.bilibili.com/video/BV15u4y1M7AH/'],['之了 · 100 道易错题','https://www.bilibili.com/video/BV1rR4tzYEmn/'],['2023 新教材朗读','https://www.bilibili.com/video/BV1Y841117m4/']].map(([t,u])=>link(t,u)).join('')+'</div>')+
+ detail('项目与作者','<p>作者 GitHub：'+link('@aiyinsitan520','https://github.com/aiyinsitan520')+'　项目仓库：'+link('xigai-atlas','https://github.com/aiyinsitan520/xigai-atlas')+'</p><p>在线入口：'+link('GitHub Pages','https://aiyinsitan520.github.io/xigai-atlas/')+'　'+link('Cloudflare Pages','https://xigai-atlas.pages.dev/')+'。离线文件与线上版功能一致；PDF 与 Xmind 可在任一入口的 downloads 页下载。若发现错误或有建议，欢迎在 '+link('Issues','https://github.com/aiyinsitan520/xigai-atlas/issues')+' 留言。</p><p>题库、教材和视频版权归原权利人所有；本页仅用于个人复习，不代替课程与题库原文。</p>')+
  D.sources.map(([title,s])=>detail(title,'<div class="sourceLinks">'+s.map(([t,url])=>link(t,url)).join('')+'</div>')).join('')+
  '<p class="fine" style="margin-top:12px">公开资源用于核对概念、学习方法和展示方式。所有题目来自本机题库。正文可离线使用，打开外部出处需联网。</p></div>','about');
 }
